@@ -1,0 +1,31 @@
+@import "tailwindcss";
+body{
+  margin:0;
+  font-family: Inter, sans-serif;
+}
+
+
+
+@theme {
+
+  /* Primary – Neon Purple */
+  --color-primary: #6C2BD9;
+
+  /* Secondary – Electric Violet */
+  --color-secondary: #8B5CF6;
+
+  /* Accent Glow */
+  --color-highlight: #A78BFA;
+
+  /* Background – Deep Space */
+  --color-background: #0F0F1A;
+
+  /* Card Surface */
+  --color-light: #1A1A2E;
+
+  /* Main Text */
+  --color-text: #E5E7EB;
+
+  /* Danger */
+  --color-danger: #F43F5E;
+}
